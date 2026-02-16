@@ -1,0 +1,9 @@
+{
+  "enabled": false,
+  "kicker": "PROMOCJA",
+  "title": "-10% na wejście rodzinne",
+  "text": "Promocja ważna do końca miesiąca. Zadzwoń i zapytaj o szczegóły.",
+  "buttonText": "Zapytaj o promocję",
+  "buttonHref": "#kontakt",
+  "buttonNewTab": false
+}
